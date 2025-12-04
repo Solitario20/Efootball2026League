@@ -1,0 +1,25 @@
+   /* Telefon formati */
+@media screen and (max-width: 768px){
+    .navbar ,.collapse {
+    background-color: #CDD113;
+    color: aliceblue;
+}
+}
+   /* Komputer formati */
+@media screen and (min-width: 768px) {
+  .navbar {
+    background-color: #CDD113;
+  }
+  .carousel {
+    margin: 200px;
+    margin-top: 20px;
+  }
+  img {
+    border-radius: 50px;
+    transition: .4s;
+  }
+  img:hover{
+    scale: 1.1;
+  }
+
+}
